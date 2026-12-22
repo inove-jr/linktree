@@ -1,16 +1,51 @@
-# React + Vite
+# Linktree da Inove Jr.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A página oficial de links rápidos da Inove Jr., criada para centralizar os principais canais da organização na bio do Instagram e em outras redes sociais.
 
-Currently, two official plugins are available:
+## Acesso (Deploy)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://contato.inovejr.com.br/
 
-## React Compiler
+## Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Tailwind CSS
 
-## Expanding the Oxlint configuration
+## Como Executar Localmente
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Pré-requisitos: Node.js e npm instalados.
+
+```bash
+git clone https://github.com/inove-jr/linktree.git
+cd linktree
+npm install
+npm run dev
+```
+
+O Vite iniciará o servidor de desenvolvimento e exibirá o endereço local no terminal.
+
+## Como Atualizar os Links
+
+Os botões exibidos na página são gerados a partir do arquivo `src/data.json`. Cada item do array `redes_sociais` pode ser alterado, removido ou duplicado para adicionar um novo botão.
+
+Exemplo de estrutura:
+
+```json
+{
+  "id": 5,
+  "plataforma": "instagram",
+  "url": "https://www.instagram.com/inovejr/",
+  "icone": "/instagram.png",
+  "texto": "Instagram"
+}
+```
+
+- Para editar um link, altere `url` e, se necessário, `texto` e `plataforma`.
+- Para remover um botão, exclua o objeto correspondente dentro de `redes_sociais`.
+- Para adicionar um botão, insira um novo objeto no array e use um `id` único.
+- Para alterar ou adicionar ícones, coloque os arquivos de imagem na pasta `public/` e informe o nome ou caminho correspondente no campo `icone`, por exemplo: `/instagram.png`.
+
+## Créditos
+
+Desenvolvido pelo Setor de Projetos da Inove Jr.
