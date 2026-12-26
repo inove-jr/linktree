@@ -27,6 +27,13 @@
             "url": "https://docs.google.com/forms/d/e/1FAIpQLSfvXQH-rSmwZNW2yRDRD5jhIgEyidx5TA2HCV6exSxCXIwLKA/closedform", 
             "icone": "/povo.png",
             "texto": "Processo Seletivo"
+        },
+        {
+            "id": 5,
+            "plataforma": "site", 
+            "url": "https://inovejr.com.br/", 
+            "icone": "globe.svg",
+            "texto": "Nosso site"
         }
     ]
 }
